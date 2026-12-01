@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafeteria</title>
+    <link rel="stylesheet" href="estilos.css">
+
+</head>
+
+
+<body>
+
+    <header>
+        <h1> Cafeteria</h1>
+        <p>Tu cafetería escolar favorita</p>
+    </header>
+
+    <nav>
+        <a href="#menu">Menú</a>
+        <a href="#pedido">Mi pedido</a>
+        <a href="#datos">Finalizar compra</a>
+    </nav>
+
+    <main class="contenedor">
+
+        <section id="menu">
+
+            <h2>Nuestro menú</h2>
+            <p>Selecciona tus productos favoritos.</p>
+
+            <div class="categorias">
+
+                <button onclick="filtrar('Todos', this)">Todos</button>
+                <button onclick="filtrar('Comida', this)">Comida</button>
+                <button onclick="filtrar('Postres', this)">Postres</button>
+                <button onclick="filtrar('Botanas', this)">Botanas</button>
+                <button onclick="filtrar('Bebidas', this)">Bebidas</button>
+
+            </div>
+
+            <div id="listaProductos" class="productos"></div>
+
+        </section>
+
+        <section id="pedido" class="seccion">
+
+            <h2>🛒 Mi pedido</h2>
+
+            <div id="carrito">
+                Tu carrito está vacío.
+            </div>
+
+            <h3>Total: $<span id="total">0.00</span> MXN</h3>
+
+            <button onclick="vaciarCarrito()">
+                Vaciar pedido
+            </button>
+
+        </section>
+
+        <section id="datos" class="seccion">
+
+            <h2>Datos del estudiante</h2>
+
+            <form id="formulario">
+
+                <label>Nombre completo:</label>
+                <input type="text" id="nombre" required>
+
+                <label>Grupo:</label>
+                <input type="text" id="grupo" placeholder="Ejemplo: 305" required>
+
+                <label>Turno:</label>
+
+                <select id="turno" required>
+                    <option value="">Selecciona tu turno</option>
+                    <option>Matutino</option>
+                    <option>Vespertino</option>
+                </select>
+
+                <label>Horario de recogida:</label>
+
+                <select id="horario" required>
+                    <option value="">Selecciona horario</option>
+                    <option>10:20</option>
+                    <option>10:25</option>
+                    <option>10:30</option>
+                    <option>10:35</option>
+                </select>
+
+                <button type="submit">
+                    Confirmar pedido
+                </button>
+
+            </form>
+
+            <div id="resultado"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>CAFETERIA CECYTEM © 2026</p>
+        <p>Gracias por tu compra </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+</body>
+</html>
